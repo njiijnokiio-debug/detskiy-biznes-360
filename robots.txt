@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xn--360-9cdulg5byb.online/sitemap.xml
