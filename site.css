@@ -358,3 +358,9 @@ h3 { letter-spacing: -.025em; }
 .review-note{margin:0 0 1.5rem;color:var(--gold,#c5aa72);font-size:.875rem;line-height:1.6}
 .application-form fieldset:disabled{opacity:1}
 .application-form button:disabled{cursor:default}
+
+/* Application feedback and non-visual spam trap. */
+.form-honeypot{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%);white-space:nowrap;pointer-events:none}
+#form-status[data-state="error"]{color:#e5a292}
+#form-status[data-state="success"]{color:#d8c28e}
+.form-captcha{max-width:100%;overflow:hidden}
